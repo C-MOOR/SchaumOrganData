@@ -15,7 +15,7 @@ plotAcrossHeart<- function( x ) {
   title_text <- paste(x,"(Heart)")
   ggplot( df ) +
     stat_summary( aes( age_sex, counts ), fun = mean, geom = "col", fill = "grey55" ) +
-    geom_jitter( aes( age_sex, counts ), width = 0.15, size = 1.2, color = "grey15" ) +
+    geom_jitter( aes( age_sex, counts ), width = 0.15, size = 1.2, color = "grey15",  height = 0, alpha = 0.6  ) +
     ggtitle(title_text)+
     xlab("Mice (age in months, sex)") +
     ylab("Average normalized counts") +
